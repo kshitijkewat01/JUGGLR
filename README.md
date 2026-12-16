@@ -37,9 +37,4 @@ Press `q` to quit or `r` to reset the count. The model file `yolov8n.pt` downloa
 - A moving camera can cause wrong counts.
 - Thresholds are not tuned.
 
-## Roadmap
 
-- [ ] Get ball detection working on a real camera
-- [ ] Add pose detection so only foot, knee and head touches count
-- [ ] Save the best score and show a progress chart
-- [ ] Make a phone-friendly app
